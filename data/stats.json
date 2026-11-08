@@ -1,9 +1,9 @@
 {
-  "total": 34,
+  "total": 35,
   "thisWeek": 1,
-  "critical": 1,
-  "high": 0,
+  "critical": 0,
+  "high": 1,
   "medium": 0,
   "low": 0,
-  "generatedAt": "2026-11-01T17:31:50.449Z"
+  "generatedAt": "2026-11-08T17:30:37.038Z"
 }

@@ -1,13 +1,13 @@
 {
-  "weekOf": "2026-10-25",
-  "generatedAt": "2026-11-01T17:31:50.487Z",
+  "weekOf": "2026-11-01",
+  "generatedAt": "2026-11-08T17:30:37.080Z",
   "eventCount": 1,
   "summary": "1 security events detected this week. AI analysis temporarily unavailable.",
   "highlights": [
-    "Binance was reportedly targeted in a $6.3 billion hack, described as one of the largest cryptocurrency heists to date, with investigators currently examining potential links to North Korea.\nSources:\n- https://www.businesstoday.in/bt-tv/whats-hot/video/binance-6-3-billion-hack-biggest-crypto-heist-ever-north-korea-link-under-scanner-564792-2026-10-30"
+    "Securitize Japan and NTT Data's digital securities platform subcontractor experienced a cyberattack that exposed customer and bond buyer data from multiple financial institutions, including Sony Bank, Rakuten Securities, Nomura Securities, and Marui Group. The breach involved unauthorized access to a digital securities platform used for tokenized assets and financial products.\nSources:\n- https://www.cryptopolitan.com/securitize-japan-breach-expose-customer-data\n- https://finance.biggo.com/news/afcce983-abb9-470e-85cd-e55e912c8b94\n- https://ascii.jp/en/elem/000/004/447/4447736"
   ],
   "trends": "Analysis pending.",
-  "riskLevel": "critical",
+  "riskLevel": "high",
   "recommendations": [
     "Review recent protocol interactions.",
     "Monitor bridge transactions.",
