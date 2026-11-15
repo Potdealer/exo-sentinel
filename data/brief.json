@@ -1,10 +1,10 @@
 {
-  "weekOf": "2026-11-01",
-  "generatedAt": "2026-11-08T17:30:37.080Z",
+  "weekOf": "2026-11-08",
+  "generatedAt": "2026-11-15T18:24:35.466Z",
   "eventCount": 1,
   "summary": "1 security events detected this week. AI analysis temporarily unavailable.",
   "highlights": [
-    "Securitize Japan and NTT Data's digital securities platform subcontractor experienced a cyberattack that exposed customer and bond buyer data from multiple financial institutions, including Sony Bank, Rakuten Securities, Nomura Securities, and Marui Group. The breach involved unauthorized access to a digital securities platform used for tokenized assets and financial products.\nSources:\n- https://www.cryptopolitan.com/securitize-japan-breach-expose-customer-data\n- https://finance.biggo.com/news/afcce983-abb9-470e-85cd-e55e912c8b94\n- https://ascii.jp/en/elem/000/004/447/4447736"
+    "Securitize Japan, a subsidiary of the digital asset platform Securitize, experienced a data breach via a shared software-as-a-service contractor. The incident compromised customer data for several Japanese financial firms, including Sony Bank, NTT Data, and Marui Group. Reports indicate NTT Data specifically reported the exposure of information belonging to approximately 80,000 users of the Sumitomo Life Vitality health program.\nSources:\n- https://www.nationthailand.com/business/tech/40073361\n- https://www.telecompaper.com/news/ntt-data-reports-data-breach-affecting-80000-sumitomo-life-vitality-users--1588323\n- https://www.cryptopolitan.com/securitize-revenue-13-second-best-quarter"
   ],
   "trends": "Analysis pending.",
   "riskLevel": "high",

@@ -1,5 +1,15 @@
 [
   {
+    "timestamp": "2026-11-10T07:51:52.000Z",
+    "entities": "Securitize",
+    "topic": "security breach",
+    "eventSummary": "Securitize Japan, a subsidiary of the digital asset platform Securitize, experienced a data breach via a shared software-as-a-service contractor. The incident compromised customer data for several Japanese financial firms, including Sony Bank, NTT Data, and Marui Group. Reports indicate NTT Data specifically reported the exposure of information belonging to approximately 80,000 users of the Sumitomo Life Vitality health program.\nSources:\n- https://www.nationthailand.com/business/tech/40073361\n- https://www.telecompaper.com/news/ntt-data-reports-data-breach-affecting-80000-sumitomo-life-vitality-users--1588323\n- https://www.cryptopolitan.com/securitize-revenue-13-second-best-quarter",
+    "_category": "security breach",
+    "_queryEntities": "blockchain bridges, cross-chain protocols",
+    "severity": "high",
+    "fetchedAt": "2026-11-15T18:24:35.422Z"
+  },
+  {
     "timestamp": "2026-11-02T09:56:56.000Z",
     "entities": "blockchain bridges, cross-chain protocols",
     "topic": "security breach",
