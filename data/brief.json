@@ -1,16 +1,12 @@
 {
-  "weekOf": "2026-11-08",
-  "generatedAt": "2026-11-15T18:24:35.466Z",
-  "eventCount": 1,
-  "summary": "1 security events detected this week. AI analysis temporarily unavailable.",
-  "highlights": [
-    "Securitize Japan, a subsidiary of the digital asset platform Securitize, experienced a data breach via a shared software-as-a-service contractor. The incident compromised customer data for several Japanese financial firms, including Sony Bank, NTT Data, and Marui Group. Reports indicate NTT Data specifically reported the exposure of information belonging to approximately 80,000 users of the Sumitomo Life Vitality health program.\nSources:\n- https://www.nationthailand.com/business/tech/40073361\n- https://www.telecompaper.com/news/ntt-data-reports-data-breach-affecting-80000-sumitomo-life-vitality-users--1588323\n- https://www.cryptopolitan.com/securitize-revenue-13-second-best-quarter"
-  ],
-  "trends": "Analysis pending.",
-  "riskLevel": "high",
+  "weekOf": "2026-11-15",
+  "generatedAt": "2026-11-22T18:57:31.882Z",
+  "summary": "No significant onchain security incidents detected this week.",
+  "highlights": [],
+  "trends": "Quiet week in onchain security. Continue monitoring bridge protocols and new token launches.",
+  "riskLevel": "low",
   "recommendations": [
-    "Review recent protocol interactions.",
-    "Monitor bridge transactions.",
-    "Verify contract approvals."
+    "Maintain standard security posture.",
+    "Review smart contract dependencies for known CVEs."
   ]
 }
